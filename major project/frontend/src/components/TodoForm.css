@@ -1,0 +1,33 @@
+.todo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.todo-form input,
+.todo-form textarea {
+  padding: 12px;
+  border-radius: 14px;
+  border: 2px solid #c7d2fe;
+  font-size: 15px;
+}
+
+.todo-form textarea {
+  resize: none;
+  min-height: 70px;
+}
+
+.todo-form button {
+  padding: 12px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+  background: linear-gradient(135deg, #6c63ff, #ec4899);
+  transition: 0.3s;
+}
+
+.todo-form button:hover {
+  transform: scale(1.04);
+}
